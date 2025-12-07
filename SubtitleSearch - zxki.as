@@ -42,7 +42,7 @@ string GetVersion()
 
 string GetDesc()
 {
-    return "https://github.com/chuwanfeng/SubtitleSearch---Thunder";
+    return "https://github.com/chuwanfeng/SubtitleSearch---zxki.git";
 }
 
 string GetLanguages()
@@ -62,7 +62,8 @@ string GetLanguages()
 
 string ServerCheck(string User, string Pass)
 {
-    string ret = HostUrlGetString(API_URL + “泰坦尼克号”);
+    string movieTitle = "泰坦尼克号";
+    string ret = HostUrlGetString(API_URL + movieTitle);
     if (ret.empty()) return "失败";
 
     JsonReader Reader;
